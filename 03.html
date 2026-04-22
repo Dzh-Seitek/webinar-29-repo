@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    const numbers = [11, 2, -19, 100, 250, 33];
+
+    const summarize = numbers.reduce((acc, num) => acc + num, 0);
+    console.log(summarize);
+
+    const fruits = ['banana', 'pear', 'apple', 'pomegranate', 'lime', 'banana', 'pear', 'banana', 'apple'];
+    const countApples = fruits.reduce((acc, fruit) => {
+        // if (!acc[fruit]) {
+        //     acc[fruit] = 1;
+        // } else {
+        //     acc[fruit]++;
+        // }
+        // return acc;
+        acc[fruit] = (acc[fruit] || 0) + 1;
+        return acc;
+    }, {})
+    console.log(countApples);
+    const countBananas = fruits.reduce((acc, num) => acc + num, 0);
+    const countPears = fruits.reduce((acc, num) => acc + num, 0);
+</script>
+</body>
+</html>
